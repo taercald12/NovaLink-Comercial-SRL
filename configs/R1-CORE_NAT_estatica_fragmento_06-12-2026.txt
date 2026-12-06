@@ -1,0 +1,12 @@
+EVIDENCIA DE CONFIGURACION PARCIAL (NO ES running-config COMPLETO)
+Fuente: Informe Ejecutivo NovaLink con evidencias UNL, seccion 22, 6 dic. 2026.
+
+R1-CORE - lineas exportadas documentadas:
+  ip nat inside source list NAT-EMPRESA interface Ethernet0/3 overload
+  ip nat inside source static 172.16.10.11 128.0.0.17
+
+Prueba desde ISP-R1:
+  ISP-R1#telnet 128.0.0.17 80
+  Trying 128.0.0.17, 80 ... Open
+
+Nota: la NAT estatica se documento posteriormente al respaldo SSH del 5 dic.; por eso NO aparece en ese TXT. No acredita por si sola respuesta HTTP de aplicacion.
