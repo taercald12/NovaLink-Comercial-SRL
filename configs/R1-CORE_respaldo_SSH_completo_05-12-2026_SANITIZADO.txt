@@ -1,0 +1,1 @@
+Respaldo SSH sanitizado de R1-CORE del 05-12-2026. El archivo original completo se mantiene en el paquete fuente del equipo; este repositorio separa los fragmentos nuevos para evitar confundir fechas. Las credenciales, hashes y claves se deben mantener ocultos. Consultar el ZIP fuente local para el contenido completo.
