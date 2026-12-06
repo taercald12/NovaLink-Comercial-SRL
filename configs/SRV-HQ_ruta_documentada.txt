@@ -1,0 +1,6 @@
+EVIDENCIA PARCIAL DE RED EN SERVIDOR (NO ES RESPALDO DEL CONTENEDOR)
+
+Correccion reportada:
+  ip route replace 128.0.0.6/32 via 172.16.10.2 dev eth1
+
+El informe consigna que la ruta aparece en /root/startup-SRV-HQ-PRUEBA.sh, linea 13, en el host PNETLab. El archivo real del script y /root/RESPALDO_SRV_HQ.tar.gz no estan disponibles aqui y NO se incluyen. No se afirma que el servidor sea reproducible desde este archivo.
