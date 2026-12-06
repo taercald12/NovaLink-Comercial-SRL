@@ -1,0 +1,13 @@
+# Credenciales y secretos
+.env
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*
+*password*
+# Respaldos locales
+respaldos/
+*.log
+.DS_Store
+Thumbs.db
