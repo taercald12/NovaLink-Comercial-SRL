@@ -1,0 +1,10 @@
+FRAGMENTO DE CONFIGURACION (NO ES running-config COMPLETO)
+
+SWAC3#show running-config interface ethernet0/0
+interface Ethernet0/0
+ description TRUNK_A_SWM1
+ switchport trunk allowed vlan 10,20,30,40,999
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+
+Nota: esta salida no incluye VLAN 80 entre las VLAN permitidas, a diferencia de SWM1 Ethernet1/2. Se conserva tal como fue observada; no se corrige sin prueba actual.
