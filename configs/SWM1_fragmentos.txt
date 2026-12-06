@@ -1,0 +1,46 @@
+FRAGMENTOS DE CONFIGURACION (NO ES running-config COMPLETO)
+
+interface Port-channel1
+ switchport trunk allowed vlan 10,20,30,40,80,999
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+!
+interface Ethernet0/0
+ description ENLACE_A_R1_CORE
+ no switchport
+ ip address 172.16.10.166 255.255.255.252
+ ipv6 address 2001:25:26:FD::2/64
+ ipv6 ospf 10 area 0
+!
+interface Ethernet0/1
+ switchport trunk allowed vlan 10,20,30,40,80,999
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ channel-group 1 mode active
+!
+interface Ethernet0/2
+ switchport trunk allowed vlan 10,20,30,40,80,999
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ channel-group 1 mode active
+!
+interface Vlan10
+ ip address 172.16.8.2 255.255.255.0
+ ip helper-address 172.16.10.165
+ standby version 2
+ standby 10 ip 172.16.8.1
+ standby 10 priority 110
+ standby 10 preempt
+ ip ospf 10 area 0
+ ipv6 address 2001:25:26:20::2/64
+ ipv6 ospf 10 area 0
+!
+interface Vlan80
+ description VLAN_SERVIDORES
+ ip address 172.16.11.2 255.255.255.224
+ standby version 2
+ standby 80 ip 172.16.11.1
+ standby 80 priority 110
+ standby 80 preempt
+
+Nota: fragmentos recogidos en distintos momentos; no se garantiza simultaneidad ni consistencia final.
