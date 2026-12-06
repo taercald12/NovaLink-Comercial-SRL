@@ -1,0 +1,21 @@
+SALIDAS DE CONSOLA APORTADAS POR EL EQUIPO (no son configuracion)
+
+ISP-R1#ping 128.0.0.5
+!!!!!
+Success rate is 100 percent (5/5)
+
+VPCS> ping 8.8.8.8
+84 bytes from 8.8.8.8 icmp_seq=1 ttl=253
+84 bytes from 8.8.8.8 icmp_seq=2 ttl=253
+84 bytes from 8.8.8.8 icmp_seq=3 ttl=253
+84 bytes from 8.8.8.8 icmp_seq=4 ttl=253
+84 bytes from 8.8.8.8 icmp_seq=5 ttl=253
+
+R1-CORE#show ip nat translations mostró traducciones ICMP desde 172.16.8.10 hacia 8.8.8.8 usando 128.0.0.5.
+
+R1-CORE#show ip nat statistics: 0 traducciones activas en consulta posterior; pico de 5; Hits 20, Misses 0. Las traducciones observadas acreditan actividad PAT anterior.
+
+SWM1#ping 172.16.10.70: 5/5.
+SWM2#ping 172.16.10.70: 5/5.
+
+Aclaracion: las 0 traducciones activas corresponden a una consulta posterior; el pico y las traducciones ICMP observadas acreditan actividad PAT anterior.
