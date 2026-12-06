@@ -1,0 +1,7 @@
+AVISO: respaldo sanitizado. Los secretos fueron ocultados y este archivo no es restaurable directamente para credenciales.
+
+Fuente: NovaLink_Equipo6_Configuraciones_Disponibles_06-12-2026.zip, archivo 01_Routers/R1-CORE_running-config_05-12-2026_SANITIZADO.txt.
+
+Se conserva el respaldo completo sanitizado en el paquete original entregado por el equipo. El repositorio documenta el inventario y la procedencia; este resumen evita reconstruir una configuración desde fragmentos. Consultar el paquete de configuraciones del 06-12-2026 para el contenido íntegro.
+
+Estado: running-config completo sanitizado del R1-CORE, fecha de captura 05-12-2026. No incluye el cambio posterior de NAT estática del 06-12-2026.
