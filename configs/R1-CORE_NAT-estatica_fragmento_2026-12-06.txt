@@ -1,0 +1,10 @@
+EVIDENCIA DE CONFIGURACION PARCIAL (NO ES running-config COMPLETO)
+
+ip nat inside source list NAT-EMPRESA interface Ethernet0/3 overload
+ip nat inside source static 172.16.10.11 128.0.0.17
+
+Prueba desde ISP-R1:
+ telnet 128.0.0.17 80
+ Trying 128.0.0.17, 80 ... Open
+
+La NAT estática se documentó el 06-12-2026 y no aparece en el respaldo R1-CORE del 05-12-2026. La conexión TCP/80 no demuestra por sí sola una respuesta HTTP de aplicación.
