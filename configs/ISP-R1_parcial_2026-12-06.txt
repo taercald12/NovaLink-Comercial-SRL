@@ -1,0 +1,13 @@
+FRAGMENTOS DOCUMENTADOS (NO ES running-config COMPLETO)
+
+ip route 128.0.0.17 255.255.255.255 128.0.0.5
+ip route 172.16.0.0 255.255.0.0 128.0.0.5
+
+show ip interface brief observado:
+Ethernet0/0 128.0.0.6 up/up
+Ethernet0/1 128.0.0.9 up/up
+Ethernet0/2 128.0.0.13 up/up
+Ethernet0/3 unassigned administratively down/down
+Loopback0 8.8.8.8 up/up
+
+Nota: salida parcial, no sustituye show running-config completo.
