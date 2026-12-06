@@ -1,0 +1,16 @@
+FRAGMENTOS DOCUMENTADOS (NO ES running-config COMPLETO)
+Fuente: informe ejecutivo con evidencias UNL, seccion 22; salida aportada en conversacion.
+
+ISP-R1 - lineas de ruta exportadas:
+  ip route 128.0.0.17 255.255.255.255 128.0.0.5
+  ip route 172.16.0.0 255.255.0.0 128.0.0.5
+
+ISP-R1#show ip interface brief
+Interface                  IP-Address      OK? Method Status                Protocol
+Ethernet0/0                128.0.0.6       YES NVRAM  up                    up
+Ethernet0/1                128.0.0.9       YES NVRAM  up                    up
+Ethernet0/2                128.0.0.13      YES NVRAM  up                    up
+Ethernet0/3                unassigned      YES NVRAM  administratively down down
+Loopback0                  8.8.8.8         YES NVRAM  up                    up
+
+Nota: show ip interface brief es una salida de estado, no una configuracion.
