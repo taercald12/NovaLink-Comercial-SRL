@@ -1,0 +1,28 @@
+FRAGMENTOS DE CONFIGURACION (NO ES running-config COMPLETO)
+
+interface Port-channel1
+ switchport trunk allowed vlan 10,20,30,40,80,999
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+!
+interface Ethernet0/0
+ description ENLACE_A_R1_CORE
+ no switchport
+ ip address 172.16.10.170 255.255.255.252
+ duplex auto
+ ipv6 address 2001:25:26:FE::2/64
+ ipv6 ospf 10 area 0
+!
+interface Ethernet0/1
+ switchport trunk allowed vlan 10,20,30,40,80,999
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ channel-group 1 mode active
+!
+interface Ethernet0/2
+ switchport trunk allowed vlan 10,20,30,40,80,999
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ channel-group 1 mode active
+
+Nota: la salida de Ethernet0/3 se corto en --More--; no se inventa el resto.
